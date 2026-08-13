@@ -1,6 +1,6 @@
 # Civic
 
-A clean, reliable, and open-source login interface built with Python and PyQt.
+A clean, reliable, and open-source login user interface sample built with Python and PyQt.
 
 ## About
 
