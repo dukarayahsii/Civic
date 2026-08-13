@@ -15,7 +15,7 @@ class TitleBar(QWidget):
         layout = QHBoxLayout(self)
         layout.setContentsMargins(10, 0, 6, 0)
 
-        self.title = QLabel("E-Herts Giriş")
+        self.title = QLabel("Login Attempt")
         layout.addWidget(self.title)
         layout.addStretch()
 
@@ -165,7 +165,6 @@ class MainWindow(QMainWindow):
 
     def handle_login(self):
         username = self.user_input.text().strip()
-        numbr = self.num_input.text().strip()
         password = self.pass_input.text()
 
         if username == "admin" and password == "1234":
